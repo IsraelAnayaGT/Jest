@@ -1,0 +1,56 @@
+# Dependencias
+node_modules/
+vendor/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Variables de entorno
+.env
+.env.local
+.env.*.local
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Build / producción
+dist/
+build/
+out/
+
+# Cache
+.cache/
+.tmp/
+temp/
+
+# IDEs y editores
+.vscode/
+.idea/
+*.swp
+
+# Archivos de cobertura
+coverage/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.env/
+
+# Java
+target/
+*.class
+
+# Archivos comprimidos
+*.zip
+*.tar.gz
+*.rar
+
+# Configuración de sistema
+*.pid
+*.seed
